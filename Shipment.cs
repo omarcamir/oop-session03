@@ -1,0 +1,124 @@
+﻿namespace Assignment2
+{
+    internal class Shipment
+    {
+        private string trackingCode;
+        private string description;
+        private decimal weight;
+        private decimal deliveryFee;
+
+        public DeliveryAddress Destination { get; set; }
+
+        public string TrackingCode
+        {
+            get
+            {
+                return this.trackingCode;
+            }
+
+            private set
+            {
+                if (!string.IsNullOrWhiteSpace(value))
+                {
+                    this.trackingCode = value;
+                }
+            }
+        }
+        public string Description
+        {
+            get
+            {
+                return this.description;
+            }
+            set
+            {
+                if (!string.IsNullOrWhiteSpace(value))
+                {
+                    this.description = value;
+                }
+
+            }
+
+        }
+        public decimal Weight
+        {
+            get
+            {
+                return this.weight;
+            }
+            set
+            {
+                if (value > 0)
+                {
+                    this.weight = value;
+
+                }
+
+            }
+
+        }
+        public decimal DeliveryFee
+        {
+            get
+            {
+                return this.deliveryFee;
+            }
+            private set
+            {
+
+                if (value > 0)
+                {
+                    this.deliveryFee = value;
+
+                }
+            }
+        }
+
+        public virtual decimal EstimatedCost => this.deliveryFee + (this.weight * 5);
+
+
+        public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination)
+        {
+            this.TrackingCode = trackingCode;
+            this.Description = description;
+            this.Weight = weight;
+            this.DeliveryFee = deliveryFee;
+            this.Destination = destination;
+
+        }
+
+        public Shipment(string trackingCode) : this(trackingCode, "unknown", 1, 50, new DeliveryAddress())
+        {
+
+        }
+        public Shipment() : this("trackingCode", "unknown", 1, 50, new DeliveryAddress())
+        {
+
+        }
+
+        public void UpdateDeliveryFee(decimal newFee)
+        {
+            if (newFee > 0)
+            {
+                DeliveryFee = newFee;
+
+            }
+        }
+
+        public void PrintShipment()
+        {
+            Console.WriteLine($"TrackingCode: {this.trackingCode}");
+            Console.WriteLine($"Description: {description}");
+            Console.WriteLine($"Weight: {weight}");
+            Console.WriteLine($"Delivery Fee: {deliveryFee}");
+            Console.WriteLine($"Destination: {this.Destination.GetFullAddress()}");
+            Console.WriteLine($"Estimated Cost: {this.EstimatedCost}");
+        }
+
+
+
+    }
+
+
+
+}
