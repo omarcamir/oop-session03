@@ -58,5 +58,13 @@
             Console.WriteLine($"Destination Country: {this.DestinationCountry}");
             Console.WriteLine($"Customs Fee: {this.CustomsFee}");
         }
+
+        public virtual void GenerateCustomsReport()
+        {
+            Console.WriteLine("International Customs Report");
+            Console.WriteLine($"Country: {this.DestinationCountry}");
+            Console.WriteLine($"Customs Fee: {this.CustomsFee}");
+
+        }
     }
 }
