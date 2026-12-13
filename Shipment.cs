@@ -105,7 +105,7 @@
             }
         }
 
-        public void PrintShipment()
+        public virtual void PrintShipment()
         {
             Console.WriteLine($"TrackingCode: {this.trackingCode}");
             Console.WriteLine($"Description: {description}");
@@ -113,6 +113,21 @@
             Console.WriteLine($"Delivery Fee: {deliveryFee}");
             Console.WriteLine($"Destination: {this.Destination.GetFullAddress()}");
             Console.WriteLine($"Estimated Cost: {this.EstimatedCost}");
+        }
+
+        public void WeightUpdate(decimal weight)
+        {
+            if (weight > 0)
+            {
+                this.Weight = weight;
+            }
+        }
+        public void WeightUpdate(decimal weight, decimal extraPackingWeight)
+        {
+            if (weight > 0 && extraPackingWeight >= 0)
+            {
+                this.Weight = weight + extraPackingWeight;
+            }
         }
 
 
