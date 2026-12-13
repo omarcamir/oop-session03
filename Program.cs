@@ -43,6 +43,41 @@
 
 
             #endregion
+            #region Q2 Sealed Classes and Methods
+            //Console.WriteLine("\nQ2 Sealed Classes and Methods");
+
+
+            // a) What is the purpose of the sealed keyword when applied to a class?
+
+            // Answer: 
+            // - When Sealed is applied to class it stops the chain of inheritence, no child can inherit it
+
+
+
+
+            //b) What is the difference between a sealed class and a sealed method?
+
+            // Answer: 
+            // - Sealed Class: 
+            //  prevents the inheritance for the class with all its members 
+
+            // - Sealed Method: 
+            //  it's for a specific method inside the class so you cannot override this method,
+            //  but you still can inherit the class with its other members
+
+
+
+            //c) Can a sealed method be overridden? Why?
+
+            // Answer: 
+            // sealed method cannot be overridden 
+            // because the sealed keyword prevents overriding 
+
+
+
+
+
+            #endregion
 
 
             Console.WriteLine("\n Part 02 : Practical Questions");
