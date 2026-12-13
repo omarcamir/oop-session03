@@ -12,6 +12,8 @@ namespace oop_session03
         {
 
             Console.WriteLine("Priority Customs Report");
+            Console.WriteLine($"Country: {DestinationCountry}");
+            Console.WriteLine($"Customs Fee: {CustomsFee}");
         }
     }
 }
