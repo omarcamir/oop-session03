@@ -8,69 +8,36 @@
 
             //Console.WriteLine("\n Part 01 : Theoretical Questions");
 
-            #region Question 1
-            //Console.WriteLine("\n Question 2");
-
-            //a) The difference between Class & Struct
-
-            // Class: 
-            //- is Refrence Type 
-            //- stored in heap
-            //- we use it for huge apps
-            //- it supports inheritence
-            //- it copies the ref (if I changed the value in one variable it changes in the other variable which copies it)
-            //- the default parameterless constructor disappears if I created a constructor with parameters
-
-            // Struct: 
-            //- is value Type 
-            //- stored in stack
-            //- we use it for small apps
-            //- it doesn't support inheritence
-            //- it copies the value (if I changed the value in one variable it doesn't change in the other variable which copies it)
-            //- the default parameterless constructor doesn't disappear if I created a constructor with parameters && in new versions I can create a parameterless constructor
-
-            //=====================================================================================================
-
-            //b) Why are classes more suitable than structs for large applications?
-
-            // Because it supports inheritence so we don't duplicate the same code several times so it makes the code messy in large apps
-            // so with class the code is more maintainable and easier to be organized
+            #region Q1 Overloading, Overriding, and Binding
+            //Console.WriteLine("\nQ1 Overloading, Overriding, and Binding");
 
 
-            #endregion
+            // a) What is the difference between Method Overloading and Method Overriding?
 
+            // Answer: 
+            // - Method Overloading: is to create the same Method with the same name but the difference is
+            // the number, types, arrangement of the parameters
 
-            #region Question 2
-            //Console.WriteLine("\n Question 2");
-
-            //public class Shipment
-            //{
-            //    public string TrackingCode { get; set; }
-            //}
-
-
-            //public class ExpressShipment : Shipment
-            //{
-            //    public decimal ExtraFee { get; set; }
-
-            //}
-
-            //a) Which class is the parent class?
-            //Answer: Shipment
-
-
-            //b) Which class is the child class?
-            //Answer: ExpressShipment
+            // - Method Overriding: is to inherit the method inside the child but with different behavior
 
 
 
-            //c) What members are inherited by ExpressShipment?
-            //Answer: ExpressShipment (child) inherites TrackingCode from Shipment (parent)
+            //b) What is the difference between Static Binding and Dynamic Binding?
+
+            // Answer: 
+            // - Static Binding: 
+            // at compile time
+            // Faster before running program
+            // Reference Type decides
+            // like : Method Overloading - Method Hiding (new)
 
 
+            // - Dynamic Binding:
+            // at run time
+            // slightly slower with every call
+            // Object Type decides
+            // like : Method overriding (virtual/override)
 
-            //d) Why is inheritance better than duplicating the same code in multiple classes?
-            //Answer: it's easier for maintain and organize, if you want to edit you do it only one time
 
 
 
