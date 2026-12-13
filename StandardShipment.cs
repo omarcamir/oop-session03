@@ -7,5 +7,10 @@
 
 
         }
+        public override void PrintShipment()
+        {
+            Console.WriteLine("Standard Shipment");
+            base.PrintShipment();
+        }
     }
 }

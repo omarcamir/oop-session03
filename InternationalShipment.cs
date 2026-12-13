@@ -45,5 +45,18 @@
             this.CustomsFee = customsFee;
 
         }
+
+        public override void PrintShipment()
+        {
+            Console.WriteLine("International Shipment");
+            base.PrintShipment();
+            //Console.WriteLine($"TrackingCode: {this.TrackingCode}");
+            //Console.WriteLine($"Description: {this.Description}");
+            //Console.WriteLine($"Weight: {this.Weight}");
+            //Console.WriteLine($"Delivery Fee: {this.DeliveryFee}");
+
+            Console.WriteLine($"Destination Country: {this.DestinationCountry}");
+            Console.WriteLine($"Customs Fee: {this.CustomsFee}");
+        }
     }
 }

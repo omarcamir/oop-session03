@@ -25,6 +25,17 @@
 
         }
 
+        public override void PrintShipment()
+        {
+            Console.WriteLine("Express Shipment");
+            base.PrintShipment();
+            //Console.WriteLine($"TrackingCode: {this.TrackingCode}");
+            //Console.WriteLine($"Description: {this.Description}");
+            //Console.WriteLine($"Weight: {this.Weight}");
+            //Console.WriteLine($"Delivery Fee: {this.DeliveryFee}");
+            Console.WriteLine($"Delivery Fee: {this.ExtraFee}");
+        }
+
 
     }
 }
